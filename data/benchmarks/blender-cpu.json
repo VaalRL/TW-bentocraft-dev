@@ -2,9 +2,9 @@
  "source": "Blender Open Data",
  "url": "https://opendata.blender.org/",
  "license": "CC0 1.0 Universal",
- "snapshot": "opendata-2026-11-24-000000+0000.jsonl",
- "snapshot_date": "2026-11-24",
- "fetched_at": "2026-11-24T15:15:41Z",
+ "snapshot": "opendata-2026-12-01-000000+0000.jsonl",
+ "snapshot_date": "2026-12-01",
+ "fetched_at": "2026-12-01T23:07:54Z",
  "blender_version": "5.1",
  "score": "三個場景（monster、junkshop、classroom）每分鐘樣本數的總和，同型號取中位數",
  "min_samples": 5,
@@ -22,8 +22,8 @@
    70
   ],
   "amd:7500F": [
-   211.5,
-   39
+   211.4,
+   40
   ],
   "amd:7700": [
    286.5,
@@ -50,8 +50,8 @@
    98
   ],
   "amd:9700X": [
-   329.8,
-   165
+   330.5,
+   166
   ],
   "amd:9800X3D": [
    371.0,
