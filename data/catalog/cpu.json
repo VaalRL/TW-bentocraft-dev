@@ -126,6 +126,34 @@
     "status": "auto"
    }
   },
+  "cpu:amd:r5-5600gt": {
+   "category": "cpu",
+   "brand": "AMD",
+   "name": "R5 5600GT",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "AMDR55600GT"
+    ]
+   },
+   "specs": {
+    "socket": {
+     "value": "AM4",
+     "source": "optgroup"
+    },
+    "igpu": {
+     "value": true,
+     "source": "title"
+    },
+    "tdp_w": {
+     "value": 65,
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   }
+  },
   "cpu:amd:r5-5600x-mpk": {
    "category": "cpu",
    "brand": "AMD",
