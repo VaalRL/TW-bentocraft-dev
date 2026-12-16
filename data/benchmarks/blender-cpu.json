@@ -2,9 +2,9 @@
  "source": "Blender Open Data",
  "url": "https://opendata.blender.org/",
  "license": "CC0 1.0 Universal",
- "snapshot": "opendata-2026-12-08-000000+0000.jsonl",
- "snapshot_date": "2026-12-08",
- "fetched_at": "2026-12-08T15:54:16Z",
+ "snapshot": "opendata-2026-12-16-000002+0000.jsonl",
+ "snapshot_date": "2026-12-16",
+ "fetched_at": "2026-12-16T00:44:00Z",
  "blender_version": "5.1",
  "score": "三個場景（monster、junkshop、classroom）每分鐘樣本數的總和，同型號取中位數",
  "min_samples": 5,
@@ -14,8 +14,8 @@
    6
   ],
   "amd:5600X": [
-   162.2,
-   44
+   162.9,
+   47
   ],
   "amd:5800X3D": [
    226.7,
@@ -46,8 +46,8 @@
    5
   ],
   "amd:9600X": [
-   278.0,
-   98
+   276.6,
+   101
   ],
   "amd:9700X": [
    330.5,
@@ -86,8 +86,8 @@
    46
   ],
   "intel:14400": [
-   207.0,
-   12
+   203.0,
+   13
   ],
   "intel:14700": [
    345.6,
