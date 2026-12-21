@@ -1083,6 +1083,47 @@
     }
    }
   },
+  "case:antec:dp505": {
+   "category": "case",
+   "brand": "Antec",
+   "name": "DP505",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "ANTECDP505"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 375.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 170.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:antec:flux": {
    "category": "case",
    "brand": "Antec",
@@ -2804,6 +2845,96 @@
     }
    }
   },
+  "case:asus:proart-pa401-wood-mesh": {
+   "category": "case",
+   "brand": "華碩 ASUS",
+   "name": "ProArt PA401 Wood 網狀版 Mesh",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "華碩PROARTPA401WOODMESH"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 315.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 160.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "other": {
+     "label": "燕麥",
+     "color": "other"
+    }
+   }
+  },
+  "case:asus:proart-pa401-wood-tg": {
+   "category": "case",
+   "brand": "華碩 ASUS",
+   "name": "ProArt PA401 Wood 透側版 TG",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "華碩PROARTPA401WOODTG"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 315.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 160.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "other": {
+     "label": "燕麥",
+     "color": "other"
+    }
+   }
+  },
   "case:asus:proart-pa602": {
    "category": "case",
    "brand": "華碩 ASUS",
@@ -4110,6 +4241,41 @@
      "label": "白",
      "color": "white"
     }
+   }
+  },
+  "case:coolermaster:elite-360": {
+   "category": "case",
+   "brand": "酷碼 Cooler Master",
+   "name": "Elite 360 開放式舞台",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "酷碼ELITE360開放式舞台"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "M-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 425.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 170.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
    }
   },
   "case:coolermaster:elite-481": {
@@ -7536,6 +7702,55 @@
     "status": "auto"
    }
   },
+  "case:cougar:mx600-max-rgb": {
+   "category": "case",
+   "brand": "COUGAR",
+   "name": "MX600 MAX RGB",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "COUGARMX600MAXRGB"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 400.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 170.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:cougar:mx600-rgb": {
    "category": "case",
    "brand": "COUGAR",
@@ -10047,6 +10262,51 @@
     }
    }
   },
+  "case:fractal-design:meshify-3-rgb-pro-46de": {
+   "category": "case",
+   "brand": "Fractal Design",
+   "name": "Meshify 3 環境燈 RGB Pro",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "FRACTALDESIGNMESHIFY3環境燈RGBPRO"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 349.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 176.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:fractal-design:meshify-3-tg": {
    "category": "case",
    "brand": "Fractal Design",
@@ -10278,6 +10538,51 @@
      "source": "vendor_spec",
      "ref": "https://support.fractal-design.com/support/solutions/articles/4000217827-meshify-3-xl-radiator-support",
      "note": "前、頂、側取自產品規格表；後方 120/140 依支援文章與手冊；頂部冷排長度上限 475 mm；無底部冷排（取自原廠頁面搜尋摘錄）"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:fractal-design:meshify-3-xl-rgb-pro-6463": {
+   "category": "case",
+   "brand": "Fractal Design",
+   "name": "Meshify 3 XL 環境燈 RGB Pro",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "FRACTALDESIGNMESHIFY3XL環境燈RGBPRO"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 512.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 182.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
     }
    },
    "review": {
@@ -11007,6 +11312,51 @@
     "chalk": {
      "label": "Chalk",
      "color": "white"
+    }
+   }
+  },
+  "case:fractal-design:summit-84f6": {
+   "category": "case",
+   "brand": "Fractal Design",
+   "name": "Summit 環境燈 極致",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "FRACTALDESIGNSUMMIT環境燈極致"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 425.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 173.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
     }
    }
   },
@@ -13699,6 +14049,41 @@
     }
    }
   },
+  "case:hyte:y70-touch-infinite-w": {
+   "category": "case",
+   "brand": "HYTE",
+   "name": "Y70 touch infinite 鋼彈W 聯名版",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "HYTEY70TOUCHINFINITE鋼彈W聯名版"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 422.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 180.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   }
+  },
   "case:inwin:a3": {
    "category": "case",
    "brand": "迎廣 InWin",
@@ -15954,6 +16339,47 @@
     }
    }
   },
+  "case:lian-li:lancool-215": {
+   "category": "case",
+   "brand": "聯力 Lian Li",
+   "name": "LANCOOL 215",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "聯力LANCOOL215"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 370.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 166.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    }
+   }
+  },
   "case:lian-li:lancool-216-rgb": {
    "category": "case",
    "brand": "聯力 Lian Li",
@@ -16717,6 +17143,55 @@
     }
    }
   },
+  "case:lian-li:vector-u100r": {
+   "category": "case",
+   "brand": "聯力 Lian Li",
+   "name": "Vector U100R",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "聯力VECTORU100R"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 410.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 100.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:lian-li:vector-v100r": {
    "category": "case",
    "brand": "聯力 Lian Li",
@@ -17287,6 +17762,41 @@
     }
    }
   },
+  "case:montech:air-1000-silent": {
+   "category": "case",
+   "brand": "Montech",
+   "name": "Air 1000 Silent",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "MONTECHAIR1000SILENT"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 340.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 165.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   }
+  },
   "case:montech:air-903-base": {
    "category": "case",
    "brand": "Montech",
@@ -17841,6 +18351,55 @@
      "source": "vendor_spec",
      "ref": "https://www.montechpc.com/king-65-pro",
      "note": "數值取自原廠頁面的搜尋摘錄（原廠網站無法直接連線）"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:montech:king-95-3d-pro": {
+   "category": "case",
+   "brand": "Montech",
+   "name": "KING 95 3D PRO",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "MONTECHKING953DPRO"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 450.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 172.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
     }
    },
    "review": {
@@ -19593,6 +20152,55 @@
     "status": "auto"
    }
   },
+  "case:msi:mpg-velox-300r-airflow-pz": {
+   "category": "case",
+   "brand": "微星 MSI",
+   "name": "MPG VELOX 300R AIRFLOW PZ",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "微星MPGVELOX300RAIRFLOWPZ"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "E-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 400.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 165.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:msi:mpg-vixta-300r-pz": {
    "category": "case",
    "brand": "微星 MSI",
@@ -20358,6 +20966,51 @@
     }
    }
   },
+  "case:nzxt:s5-rgb-deluxe": {
+   "category": "case",
+   "brand": "NZXT",
+   "name": "S5 RGB Deluxe",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "NZXTS5RGBDELUXE"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 415.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 162.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
   "case:phanteks:eclipse-g370a": {
    "category": "case",
    "brand": "Phanteks",
@@ -20619,6 +21272,36 @@
      "source": "vendor_spec",
      "ref": "https://phanteks.com/product/enthoo-pro-2-tg/",
      "note": "前置最大480/420；頂部限主機板元件高55mm；右側支架可裝480(525x134x35mm)；數值取自原廠頁面的搜尋摘錄（原廠網站無法直接連線）"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    }
+   }
+  },
+  "case:phanteks:enthoo-pro2-0030": {
+   "category": "case",
+   "brand": "Phanteks",
+   "name": "Enthoo Pro2 伺服器版",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "PHANTEKSENTHOOPRO2伺服器版"
+    ]
+   },
+   "specs": {
+    "gpu_clearance_mm": {
+     "value": 500.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 195.0,
+     "source": "title"
     }
    },
    "review": {
@@ -20945,6 +21628,41 @@
      "label": "白",
      "color": "white"
     }
+   }
+  },
+  "case:phanteks:ex5-max": {
+   "category": "case",
+   "brand": "Phanteks",
+   "name": "EX5 MAX",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "PHANTEKSEX5MAX"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 358.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 72.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
    }
   },
   "case:phanteks:nv5-mkii": {
@@ -24922,6 +25640,86 @@
     }
    }
   },
+  "case:superflower:aero-m-803": {
+   "category": "case",
+   "brand": "振華 Super Flower",
+   "name": "AERO M-803",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "振華AEROM803"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 410.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 170.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:superflower:flux-m-708": {
+   "category": "case",
+   "brand": "振華 Super Flower",
+   "name": "FLUX M-708",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "振華FLUXM708"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "M-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 410.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 165.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   }
+  },
   "case:superflower:m706": {
    "category": "case",
    "brand": "振華 Super Flower",
@@ -25034,6 +25832,235 @@
      "source": "vendor_spec",
      "ref": "https://www.super-flower.com.tw/en/products/m801bk",
      "note": "散熱器高≤180mm;底部與後方僅風扇位；數值取自原廠頁面的搜尋摘錄（原廠網站無法直接連線）"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:superflower:onyx-m-707": {
+   "category": "case",
+   "brand": "振華 Super Flower",
+   "name": "ONYX M-707",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "振華ONYXM707"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "M-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 390.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 170.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    }
+   }
+  },
+  "case:superflower:pure-m-802": {
+   "category": "case",
+   "brand": "振華 Super Flower",
+   "name": "PURE M-802",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "振華PUREM802"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 415.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 179.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:tcomas:flw": {
+   "category": "case",
+   "brand": "鈦鉭 TCOMAS",
+   "name": "FLW",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "鈦鉭TCOMASFLW"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 460.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 180.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    }
+   }
+  },
+  "case:tcomas:upg": {
+   "category": "case",
+   "brand": "鈦鉭 TCOMAS",
+   "name": "UPG",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "鈦鉭TCOMASUPG"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 430.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 160.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "ATX",
+     "source": "title"
+    }
+   },
+   "review": {
+    "status": "auto"
+   },
+   "variants": {
+    "black": {
+     "label": "黑",
+     "color": "black"
+    },
+    "white": {
+     "label": "白",
+     "color": "white"
+    }
+   }
+  },
+  "case:thermaltake:capo-x": {
+   "category": "case",
+   "brand": "曜越 Thermaltake",
+   "name": "CAPO X 雙系統機殼",
+   "status": "active",
+   "aliases": {
+    "model_keys": [
+     "曜越CAPOX雙系統機殼"
+    ]
+   },
+   "specs": {
+    "max_mb_form_factor": {
+     "value": "M-ATX",
+     "source": "title"
+    },
+    "gpu_clearance_mm": {
+     "value": 420.0,
+     "source": "title"
+    },
+    "cooler_clearance_mm": {
+     "value": 180.0,
+     "source": "title"
+    },
+    "psu_form_factors": {
+     "value": [
+      "ATX"
+     ],
+     "source": "inferred",
+     "note": "品名未標 SFX"
+    },
+    "back_connect_max_form_factor": {
+     "value": "M-ATX",
+     "source": "title"
     }
    },
    "review": {
