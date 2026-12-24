@@ -96,7 +96,7 @@ class FileTest(unittest.TestCase):
             path = Path(d, "history/coolpc.json")
             write_history(path, h)
             self.assertEqual(load_history(path, "coolpc"), h)
-            self.assertEqual(json.loads(path.read_text())["models"], {"a": [["2026-10-13", 1]], "b": [["2026-10-13", 2]]})
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["models"], {"a": [["2026-10-13", 1]], "b": [["2026-10-13", 2]]})
             self.assertEqual(load_history(Path(d, "missing.json"), "coolpc"), empty_history("coolpc"))
 
 

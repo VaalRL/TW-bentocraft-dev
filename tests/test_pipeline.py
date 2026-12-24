@@ -228,7 +228,7 @@ class UpdatePricesTest(unittest.TestCase):
         with mock.patch.object(sys, "argv", argv), mock.patch.dict(os.environ, {"GITHUB_OUTPUT": str(gh_out)}), \
                 mock.patch.object(update_prices, "MIN_ITEMS", 3), redirect_stdout(io.StringIO()):
             code = update_prices.main()
-        return code, gh_out.read_text() if gh_out.exists() else ""
+        return code, gh_out.read_text(encoding="utf-8") if gh_out.exists() else ""
 
     def test_success_then_stale_fallback(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -237,7 +237,7 @@ class UpdatePricesTest(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertIn("crawl_ok=true", gh)
             self.assertIn("match_warning=報價對應到規格庫的比例偏低", gh)  # 測試用的規格庫是空的
-            first = json.loads(out.read_text())
+            first = json.loads(out.read_text(encoding="utf-8"))
             self.assertEqual(first["status"], "ok")
             self.assertEqual(schema_errors(PRICES_VALIDATOR, first), [])
 
@@ -246,7 +246,7 @@ class UpdatePricesTest(unittest.TestCase):
             code, gh = self.run_main(page({("n12", "顯示卡VGA"): ROWS[("n12", "顯示卡VGA")]}), out)
             self.assertEqual(code, 0)
             self.assertIn("crawl_ok=false", gh)
-            second = json.loads(out.read_text())
+            second = json.loads(out.read_text(encoding="utf-8"))
             self.assertEqual(second["status"], "stale")
             self.assertEqual(second["offers"], first["offers"])
             self.assertEqual(second["fetched_at"], first["fetched_at"])
@@ -265,8 +265,8 @@ class UpdatePricesTest(unittest.TestCase):
             out = Path(tmp) / "coolpc.json"
             doc = {"schema_version": "1.0", "offers": [{"offer_id": "a"}, {"offer_id": "b"}]}
             write_prices(out, doc)
-            self.assertEqual(json.loads(out.read_text()), doc)
-            self.assertEqual(sum('"offer_id"' in line for line in out.read_text().splitlines()), 2)
+            self.assertEqual(json.loads(out.read_text(encoding="utf-8")), doc)
+            self.assertEqual(sum('"offer_id"' in line for line in out.read_text(encoding="utf-8").splitlines()), 2)
 
     def test_match_warning(self):
         ok = {"cpu": {"offers": 30, "matched": 30}, "gpu": {"offers": 200, "matched": 196}}

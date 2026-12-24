@@ -74,7 +74,7 @@ class ParseTest(unittest.TestCase):
             out = Path(d, "out.json")
             subprocess.run([sys.executable, str(ROOT / "scripts/update_cpu_benchmarks.py"), "--zip", str(zp), "--out", str(out)],
                            check=True, capture_output=True)
-            doc = json.loads(out.read_text())
+            doc = json.loads(out.read_text(encoding="utf-8"))
             self.assertEqual((doc["blender_version"], doc["snapshot_date"]), ("4.5", "2026-10-11"))
             self.assertEqual(doc["scores"], {"amd:9800X3D": [232.0, 5]})
             with zipfile.ZipFile(zp, "w") as z:  # 授權不是 CC0 時拒絕
